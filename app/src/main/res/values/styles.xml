@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Верхняя панель -->
+    <style name="TopBarStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingHorizontal">4dp</item>
+    </style>
+
+    <style name="TopBarIconButtonStyle">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="tint">@color/textPrimaryColor</item>
+    </style>
+
+    <style name="TopBarTitleStyle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginHorizontal">8dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textColor">@color/textPrimaryColor</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/montserrat_semibold</item>
+    </style>
+
+    <!-- Тексты -->
+    <style name="HeadlineTextStyle">
+        <item name="android:textColor">@color/textPrimaryColor</item>
+        <item name="android:textSize">21sp</item>
+        <item name="android:fontFamily">@font/unbounded_bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="CardTitleTextStyle">
+        <item name="android:textColor">@color/textPrimaryColor</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/montserrat_semibold</item>
+    </style>
+
+    <style name="BodyTextStyle">
+        <item name="android:textColor">@color/textPrimaryColor</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">3sp</item>
+        <item name="android:fontFamily">@font/montserrat_regular</item>
+    </style>
+
+    <!-- Цифры и короткие значения: бейджи счёта и места в рейтинге -->
+    <style name="BadgeTextStyle">
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/textPrimaryColor</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/montserrat_semibold</item>
+    </style>
+
+    <!-- Крупные числа шрифтом заголовков: количество вопросов, процент загрузки -->
+    <style name="DisplayNumberTextStyle">
+        <item name="android:textColor">@color/textPrimaryColor</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/unbounded_bold</item>
+    </style>
+
+    <!-- Текст на цветной панели результата ответа -->
+    <style name="ResultMessageTextStyle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/montserrat_semibold</item>
+    </style>
+
+    <style name="CaptionTextStyle">
+        <item name="android:textColor">@color/textSecondaryColor</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/montserrat_medium</item>
+    </style>
+
+    <!-- Карточки -->
+    <style name="CardContainerStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/shape_card</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <style name="ClickableCardStyle" parent="CardContainerStyle">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <style name="IconCircleStyle">
+        <!-- Плитка со слегка скруглёнными углами (shape_circle) -->
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:background">@drawable/shape_circle</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="ChevronStyle">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:src">@drawable/ic_chevron_right</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="tint">@color/textSecondaryColor</item>
+    </style>
+
+    <!-- Кнопки -->
+    <style name="PrimaryButtonStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:background">@drawable/shape_button_primary</item>
+        <item name="android:textColor">@color/onPrimaryColor</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:fontFamily">@font/montserrat_semibold</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="SecondaryButtonStyle" parent="PrimaryButtonStyle">
+        <item name="android:background">@drawable/shape_button_outline</item>
+        <item name="android:textColor">@color/textPrimaryColor</item>
+    </style>
+
+    <!-- Варианты ответа -->
+    <style name="VariantContainerStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">60dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:background">@drawable/shape_variant_neutral</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingHorizontal">12dp</item>
+        <item name="android:paddingVertical">10dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="VariantNumberStyle">
+        <item name="android:layout_width">32dp</item>
+        <item name="android:layout_height">32dp</item>
+        <item name="android:background">@drawable/shape_number_neutral</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/textSecondaryColor</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/montserrat_semibold</item>
+    </style>
+
+    <style name="VariantValueStyle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:textColor">@color/textPrimaryColor</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/montserrat_medium</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Фон рамки фотографии автора (по нему же обрезаются углы фото) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/surfaceColor" />
+    <corners android:radius="8dp" />
+</shape>

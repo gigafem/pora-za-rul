@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Передний слой иконки: спидометр, стрелка почти в красной зоне (безопасная зона 66x66 по центру) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M32.35,70.5A25,25 0 1 1 77.49,49.45"
+        android:strokeColor="@color/textPrimaryColor"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+    <path
+        android:pathData="M77.49,49.45A25,25 0 0 1 75.65,70.5"
+        android:strokeColor="@color/wrongAnswerColor"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+    <path
+        android:pathData="M41.01,65.5L37.11,67.75M41.01,50.5L37.11,48.25M54,43L54,38.5"
+        android:strokeColor="@color/textPrimaryColor"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="@color/wrongAnswerColor"
+        android:pathData="M52.26,56.07L71.09,42.61L55.74,59.93L50.28,61.35z" />
+    <path
+        android:fillColor="@color/textPrimaryColor"
+        android:pathData="M54,58m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>

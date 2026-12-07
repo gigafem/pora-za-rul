@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Экран загрузки в виде приборной панели: стрелка спидометра набирает скорость,
+     загорается дальний свет, и фара освещает название приложения -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundColor"
+    tools:context=".SplashActivity">
+
+    <ImageView
+        android:id="@+id/ivGlow"
+        android:layout_width="380dp"
+        android:layout_height="300dp"
+        android:alpha="0"
+        android:importantForAccessibility="no"
+        android:src="@drawable/glow_headlight"
+        app:layout_constraintBottom_toBottomOf="@+id/tvAppName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tvAppName" />
+
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:alpha="0.06"
+        android:fontFamily="@font/unbounded_black"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:letterSpacing="0.14"
+        android:lineSpacingMultiplier="0.95"
+        android:text="@string/splash_title"
+        android:textColor="@color/white"
+        android:textSize="44sp"
+        app:layout_constraintBottom_toTopOf="@+id/tvSubtitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.4"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        style="@style/CaptionTextStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:alpha="0"
+        android:letterSpacing="0.08"
+        android:text="@string/splash_subtitle"
+        android:textColor="@color/textSecondaryColor"
+        app:layout_constraintBottom_toTopOf="@+id/layoutGauge"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvAppName" />
+
+    <FrameLayout
+        android:id="@+id/layoutGauge"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="72dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvSubtitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:src="@drawable/dashboard_gauge" />
+
+        <ImageView
+            android:id="@+id/ivHighBeam"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="58dp"
+            android:alpha="0.15"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_high_beam" />
+
+        <TextView
+            android:id="@+id/tvPercent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="14dp"
+            style="@style/DisplayNumberTextStyle"
+            android:textSize="28sp"
+            tools:text="33%" />
+
+        <ImageView
+            android:id="@+id/ivNeedle"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:rotation="-120"
+            android:src="@drawable/dashboard_needle" />
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

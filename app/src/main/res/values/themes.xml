@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Тёмная тема приложения. Она не зависит от системных настроек телефона -->
+    <style name="Base.Theme.Milyutina_project" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="android:windowBackground">@color/backgroundColor</item>
+        <item name="android:statusBarColor">@color/backgroundColor</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/backgroundColor</item>
+        <!-- Шрифт по умолчанию для всех текстов приложения -->
+        <item name="android:fontFamily">@font/montserrat_regular</item>
+        <!-- Android 12+ сам показывает заставку с иконкой приложения. Убираем иконку,
+             чтобы был только один экран загрузки — спидометр -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/backgroundColor</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.Milyutina_project" parent="Base.Theme.Milyutina_project" />
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Палитра в стиле ПДД:
+    тёмный «асфальт» - фон, синий цвет информационных и предписывающих знаков - акцент,
+    зелёный и красный сигналы светофора - правильный и неправильный ответ.
+-->
+<resources>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Асфальт -->
+    <color name="backgroundColor">#FF121417</color>
+    <color name="surfaceColor">#FF1C1F24</color>
+    <color name="strokeColor">#FF2C3038</color>
+    <color name="numberBackgroundColor">#FF262A31</color>
+
+    <!-- Текст -->
+    <color name="textPrimaryColor">#FFECEEF2</color>
+    <color name="textSecondaryColor">#FF9BA1AB</color>
+
+    <!-- Синий цвет дорожных знаков -->
+    <color name="primaryColor">#FF3D8BFF</color>
+    <color name="primaryLightColor">#FF172338</color>
+    <color name="onPrimaryColor">#FFFFFFFF</color>
+
+    <!-- Сигналы светофора -->
+    <color name="correctAnswerColor">#FF2DBE6C</color>
+    <color name="correctAnswerLightColor">#FF15301F</color>
+    <color name="wrongAnswerColor">#FFEF5350</color>
+    <color name="wrongAnswerLightColor">#FF361A1B</color>
+    <color name="ratingColor">#FFFFC21A</color>
+</resources>

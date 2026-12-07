@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Свет фары: радиальный градиент от синего центра к прозрачному краю -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:centerColor="#333D8BFF"
+        android:endColor="#003D8BFF"
+        android:gradientRadius="150dp"
+        android:startColor="#8C3D8BFF"
+        android:type="radial" />
+</shape>

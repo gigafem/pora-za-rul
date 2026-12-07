@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Шкала спидометра для экрана загрузки: дуга 240°, мелкие и крупные деления, красная зона -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <path
+        android:pathData="M26.47,174A108,108 0 1 1 227.41,108.71"
+        android:strokeColor="@color/strokeColor"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+    <path
+        android:pathData="M227.41,108.71A108,108 0 0 1 213.53,174"
+        android:strokeColor="@color/wrongAnswerColor"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+    <path
+        android:pathData="M27.28,157.46L25.43,158.21M22.97,144.19L21.03,144.68M20.55,130.45L18.56,130.66M20.06,116.51L18.06,116.44M24.89,89.1L22.99,88.48M30.12,76.16L28.32,75.29M37.1,64.08L35.44,62.96M45.69,53.09L44.2,51.75M67.01,35.2L65.95,33.5M79.33,28.65L78.51,26.82M92.44,23.87L91.88,21.95M106.08,20.97L105.8,18.99M133.92,20.97L134.2,18.99M147.56,23.87L148.12,21.95M160.67,28.65L161.49,26.82M172.99,35.2L174.05,33.5M194.31,53.09L195.8,51.75M202.9,64.08L204.56,62.96M209.88,76.16L211.68,75.29M215.11,89.1L217.01,88.48"
+        android:strokeColor="@color/textSecondaryColor"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.5" />
+    <path
+        android:pathData="M43.79,164L31.67,171M33.34,104.72L19.55,102.29M63.43,52.59L54.44,41.86M120,32L120,18M176.57,52.59L185.56,41.86M206.66,104.72L220.45,102.29"
+        android:strokeColor="@color/textPrimaryColor"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+    <path
+        android:pathData="M219.94,116.51L221.94,116.44M219.45,130.45L221.44,130.66M217.03,144.19L218.97,144.68M212.72,157.46L214.57,158.21M196.21,164L208.33,171"
+        android:strokeColor="@color/wrongAnswerColor"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+</vector>

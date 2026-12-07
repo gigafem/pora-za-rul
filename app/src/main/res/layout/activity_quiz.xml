@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundColor"
+    tools:context=".QuizActivity">
+
+    <LinearLayout
+        android:id="@+id/layoutTopBar"
+        style="@style/TopBarStyle"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/ibClose"
+            style="@style/TopBarIconButtonStyle"
+            android:contentDescription="@string/content_description_close"
+            android:src="@drawable/ic_close" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTopic"
+                style="@style/CardTitleTextStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="Дорожные знаки" />
+
+            <TextView
+                android:id="@+id/tvProgress"
+                style="@style/CaptionTextStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="Вопрос 3 из 10" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/pbQuiz"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="0dp"
+        android:layout_height="6dp"
+        android:layout_marginHorizontal="16dp"
+        android:progressDrawable="@drawable/progress_quiz"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/layoutTopBar"
+        tools:max="10"
+        tools:progress="3" />
+
+    <ScrollView
+        android:id="@+id/svQuestion"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/layoutResult"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pbQuiz">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/ivQuestionPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:adjustViewBounds="true"
+                android:background="@drawable/shape_image_container"
+                android:contentDescription="@string/content_description_question_image"
+                android:scaleType="fitCenter"
+                tools:src="@drawable/photo_sign_bridge" />
+
+            <FrameLayout
+                android:id="@+id/layoutQuestionPlaceholder"
+                android:layout_width="match_parent"
+                android:layout_height="190dp"
+                android:background="@drawable/shape_image_container"
+                android:visibility="gone">
+
+                <ImageView
+                    android:id="@+id/ivQuestionPlaceholder"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    tools:src="@drawable/illustration_first_aid" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvQuestion"
+                style="@style/CardTitleTextStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textSize="18sp"
+                tools:text="Что означает этот знак?" />
+
+            <LinearLayout
+                android:id="@+id/layoutAnswer1"
+                style="@style/VariantContainerStyle">
+
+                <TextView
+                    android:id="@+id/tvVariantNumber1"
+                    style="@style/VariantNumberStyle"
+                    android:text="@string/variant_number_1" />
+
+                <TextView
+                    android:id="@+id/tvVariantValue1"
+                    style="@style/VariantValueStyle"
+                    tools:text="Уступите дорогу" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutAnswer2"
+                style="@style/VariantContainerStyle">
+
+                <TextView
+                    android:id="@+id/tvVariantNumber2"
+                    style="@style/VariantNumberStyle"
+                    android:text="@string/variant_number_2" />
+
+                <TextView
+                    android:id="@+id/tvVariantValue2"
+                    style="@style/VariantValueStyle"
+                    tools:text="Главная дорога" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutAnswer3"
+                style="@style/VariantContainerStyle">
+
+                <TextView
+                    android:id="@+id/tvVariantNumber3"
+                    style="@style/VariantNumberStyle"
+                    android:text="@string/variant_number_3" />
+
+                <TextView
+                    android:id="@+id/tvVariantValue3"
+                    style="@style/VariantValueStyle"
+                    tools:text="Движение без остановки запрещено" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutAnswer4"
+                style="@style/VariantContainerStyle">
+
+                <TextView
+                    android:id="@+id/tvVariantNumber4"
+                    style="@style/VariantNumberStyle"
+                    android:text="@string/variant_number_4" />
+
+                <TextView
+                    android:id="@+id/tvVariantValue4"
+                    style="@style/VariantValueStyle"
+                    tools:text="Опасный поворот" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Панель результата ответа, как в лабораторной работе №5 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layoutResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/correctAnswerColor"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:visibility="visible">
+
+        <ImageView
+            android:id="@+id/ivResultIcon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="18dp"
+            android:contentDescription="@string/content_description_result_icon"
+            android:src="@drawable/ic_correct"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/white" />
+
+        <TextView
+            android:id="@+id/tvResultMessage"
+            style="@style/ResultMessageTextStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            app:layout_constraintBottom_toBottomOf="@+id/ivResultIcon"
+            app:layout_constraintStart_toEndOf="@+id/ivResultIcon"
+            app:layout_constraintTop_toTopOf="@+id/ivResultIcon"
+            tools:text="@string/title_correct" />
+
+        <android.widget.Button
+            android:id="@+id/btnContinue"
+            style="@style/PrimaryButtonStyle"
+            android:layout_width="0dp"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="@color/white"
+            android:text="@string/button_next"
+            android:textColor="@color/correctAnswerColor"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ivResultIcon" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

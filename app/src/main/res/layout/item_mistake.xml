@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/CardContainerStyle"
+    android:layout_marginTop="12dp"
+    android:orientation="vertical">
+
+    <ImageView
+        android:id="@+id/ivQuestionPhoto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:adjustViewBounds="true"
+        android:background="@drawable/shape_image_container"
+        android:contentDescription="@string/content_description_question_image"
+        android:scaleType="fitCenter"
+        tools:src="@drawable/photo_sign_bridge" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/ivQuestionPlaceholder"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginEnd="12dp"
+            android:importantForAccessibility="no"
+            android:visibility="gone"
+            tools:src="@drawable/illustration_first_aid" />
+
+        <TextView
+            android:id="@+id/tvQuestion"
+            style="@style/CardTitleTextStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="Можно ли Вам въехать на мост первым?" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvYourAnswer"
+        style="@style/BodyTextStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/shape_variant_wrong"
+        android:padding="12dp"
+        android:textColor="@color/wrongAnswerColor"
+        tools:text="Ваш ответ: Остановка запрещена" />
+
+    <TextView
+        android:id="@+id/tvCorrectAnswer"
+        style="@style/BodyTextStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/shape_variant_correct"
+        android:padding="12dp"
+        android:textColor="@color/correctAnswerColor"
+        tools:text="Правильный ответ: Стоянка запрещена" />
+
+    <TextView
+        android:id="@+id/tvExplanation"
+        style="@style/BodyTextStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="@color/textSecondaryColor"
+        tools:text="Разбор: знак 3.28 запрещает стоянку, но остановка разрешена." />
+
+</LinearLayout>
